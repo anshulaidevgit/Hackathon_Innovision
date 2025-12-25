@@ -1,0 +1,9 @@
+# Model weights
+yolov8n.pt
+
+# Credentials
+creds.txt
+
+# Checkpoints
+.ipynb_checkpoints/
+
